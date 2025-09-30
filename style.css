@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 25px;
+    line-height: 1.6;
+
+}
+header {
+    background: #242424;
+    color: #ffffff;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    padding: 5px;
+    gap: 20px;
+    
+}
+
+nav a {
+    color:#fff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 25px;
+    font-style: normal;
+    transition: color 0.3s;
+}
+nav a:hover{
+    color: #2c4097;
+}
+
+section {
+    height: 100vh;
+    padding: 40px;
+    scroll-margin-top:80px
+}
+
+#home { background: #f4f4f4; }
+#sobre { background: #e5e5e5; }
+#contato { background: #f4f4f4; }
+
+footer { 
+    background: #333;
+    color: #ffff;
+    text-align: center;
+    padding: 15px;
+ }
